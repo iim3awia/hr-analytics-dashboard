@@ -1,0 +1,181 @@
+employee_id,employee_name,department,job_title,status,hire_date,exit_date,salary,satisfaction_score,performance_score,manager_rating,overtime_hours_per_month,training_hours,years_at_company,hiring_source,work_model
+EMP-001,Dalia Khalil,Engineering,Data Analyst,Active,2014-11-24,,103074,4.1,4.4,3.8,23,44,11.5,Referral,On-site
+EMP-002,Lian Arslan,Operations,Operations Coordinator,Exited,2021-05-24,2022-04-21,65874,2.6,4.5,3.7,12,33,5.0,University Fair,Remote
+EMP-003,Nora Salem,Engineering,Data Analyst,Active,2019-01-29,,111701,4.1,4.5,4.4,32,29,7.3,Careers Page,On-site
+EMP-004,Yara Qasem,Support,Support Specialist,Active,2016-07-29,,68664,2.8,3.8,2.7,26,39,9.8,University Fair,On-site
+EMP-005,Sami Khalil,Sales,Business Development Rep,Active,2017-11-06,,75003,2.5,4.4,3.4,14,23,8.6,University Fair,Hybrid
+EMP-006,Ava Duran,Sales,Business Development Rep,Active,2014-10-15,,82775,4.4,4.0,3.7,31,45,11.6,University Fair,On-site
+EMP-007,Dalia Abbasi,Support,Customer Success Associate,Active,2024-07-25,,55170,3.1,3.2,3.6,15,11,1.9,Careers Page,Hybrid
+EMP-008,Sofia Celik,Sales,Business Development Rep,Exited,2025-06-15,2025-12-23,63500,2.3,3.8,4.4,22,19,1.0,Careers Page,On-site
+EMP-009,Emir Haddad,Support,Technical Support Agent,Active,2022-10-06,,50997,3.3,3.8,3.8,30,39,3.7,Referral,On-site
+EMP-010,Lian Duran,Sales,Business Development Rep,Active,2018-08-23,,82433,2.9,3.7,3.7,38,51,7.8,LinkedIn,Remote
+EMP-011,Zoe Kaya,Operations,Operations Analyst,Active,2016-09-10,,64396,3.2,3.4,3.6,34,20,9.7,Careers Page,Hybrid
+EMP-012,Maya Faris,Engineering,Frontend Developer,Active,2021-05-19,,100801,3.9,4.7,3.8,41,45,5.0,University Fair,Remote
+EMP-013,Leo Demir,Marketing,SEO Analyst,Active,2020-01-29,,86565,3.7,3.1,4.5,39,9,6.3,Referral,On-site
+EMP-014,Zaid Yilmaz,Support,Technical Support Agent,Active,2015-06-05,,54343,3.4,4.2,2.7,7,16,11.0,University Fair,Remote
+EMP-015,Zaid Abbasi,Engineering,Frontend Developer,Active,2018-08-08,,114988,2.6,2.9,3.5,24,23,7.8,Careers Page,Hybrid
+EMP-016,Maya Arslan,HR,Recruiter,Active,2021-11-03,,69957,3.7,3.5,3.5,8,12,4.6,Recruiter,Hybrid
+EMP-017,Adam Sahin,HR,HR Specialist,Exited,2017-06-26,2020-08-21,68944,2.0,4.2,4.9,26,25,8.9,University Fair,Hybrid
+EMP-018,Maya Aydin,Marketing,SEO Analyst,Active,2020-06-16,,82183,2.1,4.0,3.6,23,44,6.0,Recruiter,Hybrid
+EMP-019,Maya Nasser,HR,HR Specialist,Exited,2015-10-26,2025-02-14,68059,3.4,4.0,4.3,25,50,10.6,Referral,Hybrid
+EMP-020,Dalia Aksoy,Finance,Accountant,Active,2022-08-15,,90546,3.2,4.1,4.5,28,36,3.8,Careers Page,Remote
+EMP-021,Layla Nasser,Marketing,SEO Analyst,Active,2020-05-28,,61108,3.5,4.1,4.3,6,15,6.0,University Fair,Hybrid
+EMP-022,Leo Karim,Engineering,QA Engineer,Active,2023-09-20,,82233,3.4,3.5,3.3,11,44,2.7,Recruiter,Remote
+EMP-023,Noah Demir,HR,People Operations Associate,Active,2017-09-08,,69653,3.2,4.3,3.7,29,50,8.7,Careers Page,Remote
+EMP-024,Sofia Demir,HR,People Operations Associate,Active,2021-12-16,,89892,2.9,3.8,3.1,15,38,4.5,Referral,Remote
+EMP-025,Yara Celik,Operations,Operations Analyst,Active,2023-07-27,,81735,3.0,3.5,4.0,8,41,2.8,Recruiter,Hybrid
+EMP-026,Hana Aksoy,Engineering,DevOps Engineer,Active,2023-05-02,,88826,2.6,4.1,3.5,30,34,3.1,LinkedIn,Remote
+EMP-027,Jad Abbasi,HR,Training Coordinator,Exited,2017-12-06,2019-08-26,69093,2.1,3.5,5.0,21,39,8.5,Recruiter,Remote
+EMP-028,Kerem Aydin,Sales,Sales Executive,Active,2023-09-02,,82742,3.3,4.8,3.7,17,22,2.7,Referral,Remote
+EMP-029,Dalia Sahin,Support,Support Specialist,Active,2025-03-10,,58296,4.1,3.1,3.4,25,5,1.2,LinkedIn,Hybrid
+EMP-030,Layla Faris,HR,Recruiter,Active,2024-07-20,,53493,4.6,4.5,3.7,22,8,1.9,Referral,Remote
+EMP-031,Lian Salem,HR,HR Specialist,Active,2022-10-29,,58892,3.8,2.5,4.4,36,50,3.6,Careers Page,Hybrid
+EMP-032,Nora Celik,Sales,Business Development Rep,Active,2019-08-20,,73458,2.0,3.3,3.9,38,17,6.8,University Fair,Remote
+EMP-033,Aiden Eren,Marketing,Content Strategist,Active,2025-06-30,,62320,2.8,5.0,4.3,20,11,0.9,LinkedIn,On-site
+EMP-034,Zoe Sahin,HR,HR Specialist,Active,2014-12-01,,88813,2.0,4.7,3.7,35,30,11.5,LinkedIn,Remote
+EMP-035,Sofia Duran,Operations,Operations Coordinator,Active,2019-03-06,,74098,5.0,4.5,3.9,8,8,7.2,University Fair,Remote
+EMP-036,Lina Salem,Marketing,Marketing Specialist,Active,2022-01-13,,80288,4.9,4.1,3.9,30,12,4.4,LinkedIn,On-site
+EMP-037,Yara Celik,Finance,Financial Analyst,Active,2023-07-15,,75567,3.0,3.7,3.1,14,35,2.9,Recruiter,Remote
+EMP-038,Emir Yilmaz,Marketing,Content Strategist,Active,2018-02-27,,75216,2.4,3.8,3.5,29,14,8.3,Recruiter,On-site
+EMP-039,Zaid Karim,Finance,Financial Analyst,Active,2015-10-11,,96938,3.3,3.7,3.8,9,44,10.6,LinkedIn,Hybrid
+EMP-040,Sami Mansour,Support,Support Specialist,Exited,2018-04-09,2022-04-07,54361,3.0,4.8,4.0,33,24,8.1,LinkedIn,Remote
+EMP-041,Zaid Yousef,Sales,Business Development Rep,Exited,2018-10-12,2024-11-16,86178,2.9,3.6,3.9,24,31,7.6,Referral,On-site
+EMP-042,Rami Salem,Marketing,Content Strategist,Active,2024-07-10,,63340,2.8,3.6,4.1,5,36,1.9,LinkedIn,Hybrid
+EMP-043,Tala Karim,Operations,Supply Planner,Active,2022-08-01,,66471,2.4,3.7,3.1,36,39,3.8,Referral,Remote
+EMP-044,Noah Kaya,Support,Customer Success Associate,Active,2017-06-30,,66230,4.9,3.6,2.3,27,19,8.9,Careers Page,Hybrid
+EMP-045,Ryan Abbasi,Engineering,Data Analyst,Active,2017-02-17,,83780,3.7,4.9,2.9,20,7,9.3,Referral,Hybrid
+EMP-046,Aiden Aydin,Marketing,Marketing Specialist,Exited,2023-02-12,2026-03-26,68818,2.4,3.7,3.5,16,38,3.3,Recruiter,On-site
+EMP-047,Mina Yousef,Support,Support Specialist,Active,2018-06-27,,73357,3.1,4.5,4.6,23,13,7.9,Referral,On-site
+EMP-048,Sofia Duran,Sales,Sales Executive,Active,2022-09-01,,79635,3.3,3.5,3.7,4,12,3.7,Recruiter,On-site
+EMP-049,Amira Khalil,Support,Customer Success Associate,Active,2021-01-12,,55887,3.8,4.0,3.5,17,20,5.4,Careers Page,On-site
+EMP-050,Zaid Haddad,Support,Technical Support Agent,Active,2024-10-03,,46128,3.1,3.9,4.0,15,7,1.7,Recruiter,Hybrid
+EMP-051,Sofia Faris,Engineering,QA Engineer,Exited,2021-03-02,2024-04-21,99801,2.4,3.9,3.3,29,46,5.2,Referral,Remote
+EMP-052,Emir Celik,Finance,Accountant,Active,2014-07-06,,97660,2.9,3.3,3.3,34,30,11.9,Recruiter,Remote
+EMP-053,Mina Faris,Support,Customer Success Associate,Active,2023-07-23,,76416,3.9,2.9,3.7,8,40,2.9,Referral,Hybrid
+EMP-054,Noah Aksoy,Sales,Account Manager,Active,2016-12-02,,72518,3.8,3.9,2.7,12,50,9.5,Referral,Hybrid
+EMP-055,Aiden Aksoy,Finance,Financial Analyst,Active,2023-05-14,,71616,2.3,5.0,4.2,6,42,3.0,Referral,Hybrid
+EMP-056,Ethan Karim,Sales,Sales Executive,Exited,2015-10-12,2018-01-10,98846,2.9,3.7,4.2,26,8,10.6,Recruiter,On-site
+EMP-057,Emir Abbasi,Marketing,Content Strategist,Active,2017-04-30,,90339,4.3,4.4,3.8,35,4,9.1,University Fair,On-site
+EMP-058,Hana Abbasi,Sales,Business Development Rep,Exited,2024-06-14,2025-06-06,61303,3.1,4.5,4.9,29,14,2.0,Referral,Remote
+EMP-059,Ethan Khalil,HR,People Operations Associate,Active,2016-05-15,,85017,2.3,5.0,4.4,16,49,10.0,University Fair,Remote
+EMP-060,Zoe Celik,Operations,Operations Coordinator,Active,2025-02-24,,66738,5.0,4.2,3.9,12,36,1.3,Referral,Remote
+EMP-061,Jad Nasser,Finance,Financial Analyst,Active,2018-03-28,,90137,3.4,3.2,2.7,19,49,8.2,Recruiter,Remote
+EMP-062,Mila Yousef,Marketing,Content Strategist,Active,2019-06-28,,57848,2.6,3.8,4.5,6,35,6.9,Recruiter,Hybrid
+EMP-063,Ava Arslan,HR,People Operations Associate,Active,2024-03-01,,84647,3.5,4.2,3.8,11,51,2.3,LinkedIn,Hybrid
+EMP-064,Yara Nasser,HR,Recruiter,Active,2019-09-09,,61376,5.0,2.8,3.9,9,18,6.7,LinkedIn,Hybrid
+EMP-065,Hana Arslan,Finance,Financial Analyst,Active,2016-07-24,,83002,3.5,4.8,3.0,10,23,9.9,Recruiter,Hybrid
+EMP-066,Layla Abbasi,Finance,Payroll Specialist,Active,2023-06-04,,83526,3.2,3.2,3.3,10,35,3.0,Careers Page,On-site
+EMP-067,Lina Aksoy,Finance,Accountant,Exited,2017-09-08,2024-05-10,99514,2.0,2.6,4.2,17,28,8.7,Referral,On-site
+EMP-068,Hana Celik,Finance,Accountant,Active,2021-03-09,,73236,3.5,1.9,3.0,3,34,5.2,LinkedIn,Hybrid
+EMP-069,Kerem Demir,Operations,Supply Planner,Active,2015-09-19,,80795,3.1,4.5,3.7,38,33,10.7,Referral,Remote
+EMP-070,Sara Qasem,Marketing,SEO Analyst,Active,2017-01-18,,61995,2.9,3.5,2.6,14,46,9.4,Recruiter,On-site
+EMP-071,Sofia Aydin,Sales,Account Manager,Active,2023-03-03,,71257,3.6,4.6,3.3,9,50,3.2,LinkedIn,Remote
+EMP-072,Yara Aksoy,Engineering,Backend Developer,Active,2014-12-09,,97793,3.2,2.9,4.2,27,23,11.5,Referral,Hybrid
+EMP-073,Mila Salem,Operations,Supply Planner,Active,2014-02-14,,75453,2.8,4.5,3.8,26,20,12.3,Referral,On-site
+EMP-074,Zaid Duran,Finance,Payroll Specialist,Active,2018-05-20,,83778,4.2,2.8,3.6,5,34,8.0,LinkedIn,Remote
+EMP-075,Jad Sahin,Operations,Operations Analyst,Active,2020-10-02,,80453,3.8,3.5,4.1,34,14,5.7,Referral,Remote
+EMP-076,Zoe Sahin,Sales,Sales Executive,Active,2016-08-02,,92561,4.1,3.5,3.3,11,30,9.8,Careers Page,Hybrid
+EMP-077,Mila Celik,Engineering,Frontend Developer,Active,2018-03-26,,91874,3.6,4.9,4.2,16,22,8.2,University Fair,On-site
+EMP-078,Noah Kaya,Support,Customer Success Associate,Active,2020-07-11,,66458,4.1,4.1,4.2,32,18,5.9,University Fair,On-site
+EMP-079,Adam Qasem,Finance,Accountant,Exited,2021-09-22,2022-08-27,65708,3.2,3.6,3.8,30,49,4.7,Referral,Hybrid
+EMP-080,Maya Eren,Sales,Account Manager,Active,2015-03-23,,80525,3.5,4.4,4.1,40,48,11.2,Recruiter,Hybrid
+EMP-081,Ethan Mansour,HR,Training Coordinator,Active,2015-07-28,,72434,3.0,4.8,3.2,29,40,10.8,Recruiter,Hybrid
+EMP-082,Sami Kaya,Engineering,Frontend Developer,Active,2018-06-25,,86148,5.0,3.3,3.6,15,41,7.9,University Fair,Remote
+EMP-083,Jad Khalil,Support,Support Specialist,Active,2014-03-02,,63373,4.1,3.6,5.0,14,4,12.2,University Fair,Remote
+EMP-084,Mina Faris,HR,Training Coordinator,Active,2022-07-15,,68843,2.8,3.0,4.2,26,23,3.9,University Fair,On-site
+EMP-085,Layla Aydin,Finance,Payroll Specialist,Active,2025-05-15,,64086,3.6,3.0,3.6,42,9,1.0,Referral,On-site
+EMP-086,Yara Salem,HR,People Operations Associate,Active,2017-02-02,,89086,2.4,4.4,4.0,35,6,9.3,Recruiter,Hybrid
+EMP-087,Leo Yousef,HR,Recruiter,Active,2021-10-22,,90499,3.5,4.4,4.2,13,28,4.6,University Fair,On-site
+EMP-088,Jad Aksoy,Sales,Sales Executive,Active,2017-03-13,,70378,3.8,2.4,3.9,30,6,9.2,Recruiter,On-site
+EMP-089,Sara Demir,Engineering,DevOps Engineer,Active,2016-10-04,,96681,4.5,2.6,3.9,8,50,9.7,University Fair,On-site
+EMP-090,Lina Duran,Marketing,SEO Analyst,Active,2020-03-15,,75531,4.4,3.7,3.8,25,39,6.2,Careers Page,Remote
+EMP-091,Sami Abbasi,Finance,Financial Analyst,Active,2018-10-28,,71745,2.9,4.4,4.2,34,14,7.6,LinkedIn,Hybrid
+EMP-092,Jad Sahin,Support,Support Specialist,Exited,2015-05-16,2019-10-23,73380,2.4,3.6,3.6,33,7,11.0,LinkedIn,Remote
+EMP-093,Lina Mansour,Support,Support Specialist,Active,2014-05-01,,81083,4.0,4.2,3.9,27,14,12.1,Recruiter,Hybrid
+EMP-094,Mila Faris,Finance,Financial Analyst,Active,2015-10-16,,86834,3.8,4.1,3.4,6,37,10.6,Recruiter,Remote
+EMP-095,Mila Aksoy,Sales,Business Development Rep,Active,2023-05-08,,97522,3.8,4.3,5.0,4,8,3.1,Careers Page,Hybrid
+EMP-096,Zaid Salem,Marketing,Marketing Specialist,Active,2022-04-07,,66523,3.3,3.3,4.1,31,47,4.2,Careers Page,Remote
+EMP-097,Emir Salem,Operations,Operations Analyst,Active,2015-12-18,,92420,3.0,3.7,4.0,11,13,10.5,LinkedIn,On-site
+EMP-098,Nora Nasser,Sales,Sales Executive,Active,2015-05-15,,68738,4.7,3.2,3.5,40,39,11.0,Careers Page,Remote
+EMP-099,Zoe Faris,Marketing,Marketing Specialist,Active,2025-04-11,,67078,3.2,4.9,3.6,19,43,1.1,Referral,Remote
+EMP-100,Nora Kaya,HR,HR Specialist,Active,2019-10-06,,54871,3.5,5.0,3.2,32,45,6.7,LinkedIn,Hybrid
+EMP-101,Ethan Mansour,HR,HR Specialist,Active,2024-12-20,,81617,4.9,3.5,2.5,19,11,1.4,Referral,Hybrid
+EMP-102,Dalia Mansour,Support,Support Specialist,Active,2019-01-08,,56926,4.0,2.9,3.6,24,28,7.4,University Fair,Remote
+EMP-103,Zaid Haddad,Finance,Financial Analyst,Active,2022-04-06,,80754,3.5,4.1,3.9,7,46,4.2,Referral,On-site
+EMP-104,Sara Qasem,HR,Training Coordinator,Exited,2021-09-27,2026-04-24,64507,2.7,4.9,3.0,27,24,4.7,Referral,On-site
+EMP-105,Mila Abbasi,Support,Technical Support Agent,Exited,2023-05-22,2025-03-07,79574,2.4,3.9,4.6,4,49,3.0,Careers Page,On-site
+EMP-106,Dalia Eren,Finance,Payroll Specialist,Active,2015-01-28,,103731,2.8,3.6,2.9,6,8,11.3,Careers Page,Remote
+EMP-107,Amira Nasser,Sales,Account Manager,Active,2019-01-06,,64411,3.5,3.8,2.6,33,33,7.4,Recruiter,On-site
+EMP-108,Mina Yilmaz,Marketing,SEO Analyst,Active,2017-12-28,,76756,3.4,4.3,4.4,25,39,8.4,Careers Page,On-site
+EMP-109,Lina Khalil,Finance,Financial Analyst,Active,2017-04-19,,100530,3.2,3.6,5.0,22,37,9.1,Referral,Hybrid
+EMP-110,Daniel Nasser,HR,Training Coordinator,Active,2019-03-16,,86093,2.9,3.0,5.0,13,29,7.2,Referral,Hybrid
+EMP-111,Ethan Salem,Support,Customer Success Associate,Active,2015-11-13,,57638,3.4,3.6,3.5,3,11,10.5,Careers Page,On-site
+EMP-112,Tala Duran,Engineering,DevOps Engineer,Active,2019-11-11,,87437,3.2,3.3,5.0,4,10,6.6,Careers Page,On-site
+EMP-113,Ryan Qasem,Sales,Sales Executive,Active,2020-08-07,,76330,3.7,3.8,3.7,40,26,5.8,Referral,Hybrid
+EMP-114,Zaid Salem,Engineering,DevOps Engineer,Active,2021-11-27,,102905,3.9,3.3,3.3,19,23,4.5,LinkedIn,Remote
+EMP-115,Zaid Abbasi,Sales,Business Development Rep,Active,2021-10-06,,69767,2.6,3.5,3.8,5,32,4.7,Referral,Remote
+EMP-116,Lian Aydin,Support,Technical Support Agent,Active,2019-10-09,,57705,1.9,3.9,4.6,14,14,6.6,University Fair,On-site
+EMP-117,Lian Haddad,Operations,Supply Planner,Active,2021-11-18,,84309,4.2,4.0,3.8,4,30,4.5,Recruiter,Remote
+EMP-118,Rami Demir,Engineering,DevOps Engineer,Active,2015-01-10,,104766,2.9,5.0,2.4,4,12,11.4,Referral,Hybrid
+EMP-119,Sara Abbasi,Operations,Operations Analyst,Active,2024-04-28,,78821,2.5,4.2,4.4,33,48,2.1,Recruiter,Remote
+EMP-120,Amira Celik,Support,Support Specialist,Active,2016-03-10,,68115,2.9,4.2,3.2,32,4,10.2,Careers Page,Remote
+EMP-121,Mila Aksoy,Engineering,Data Analyst,Active,2018-10-19,,88840,4.2,3.4,4.4,15,25,7.6,Recruiter,Hybrid
+EMP-122,Lina Khalil,Sales,Business Development Rep,Active,2023-05-17,,61238,3.6,3.7,5.0,42,51,3.0,University Fair,On-site
+EMP-123,Daniel Qasem,Operations,Supply Planner,Active,2016-07-06,,95979,4.8,4.7,3.1,13,26,9.9,Referral,Hybrid
+EMP-124,Lina Aksoy,Marketing,Marketing Specialist,Active,2022-11-20,,77581,4.6,4.2,3.0,5,15,3.5,Referral,Hybrid
+EMP-125,Nora Yousef,Finance,Payroll Specialist,Exited,2016-06-09,2022-12-03,88083,2.6,2.7,3.8,11,31,10.0,Referral,On-site
+EMP-126,Lina Celik,Sales,Sales Executive,Active,2018-07-31,,92258,3.2,3.7,3.6,41,14,7.8,LinkedIn,On-site
+EMP-127,Lina Abbasi,Sales,Account Manager,Active,2014-12-04,,76888,5.0,4.1,3.6,5,17,11.5,Recruiter,On-site
+EMP-128,Emir Aydin,Sales,Sales Executive,Active,2017-07-30,,74303,3.7,2.9,3.5,12,17,8.8,Recruiter,Remote
+EMP-129,Layla Aydin,Finance,Payroll Specialist,Active,2018-11-05,,76789,3.1,4.6,4.2,13,17,7.6,Careers Page,On-site
+EMP-130,Sami Arslan,Finance,Financial Analyst,Active,2024-10-20,,83798,4.5,3.2,4.7,9,38,1.6,Recruiter,On-site
+EMP-131,Aiden Karim,Support,Support Specialist,Exited,2017-02-06,2023-12-27,59980,2.7,4.7,4.0,13,45,9.3,Referral,Remote
+EMP-132,Zoe Karim,HR,Training Coordinator,Active,2015-04-30,,87579,3.9,4.0,3.2,14,6,11.1,Recruiter,Remote
+EMP-133,Layla Mansour,Support,Customer Success Associate,Active,2022-11-09,,79931,2.1,3.9,3.7,18,13,3.6,University Fair,On-site
+EMP-134,Sami Celik,HR,Training Coordinator,Active,2024-12-29,,73072,3.9,4.1,3.7,23,34,1.4,LinkedIn,Remote
+EMP-135,Nora Aydin,Finance,Payroll Specialist,Active,2021-06-29,,73060,3.5,4.1,3.5,21,17,4.9,Referral,On-site
+EMP-136,Daniel Aydin,Marketing,Content Strategist,Active,2014-07-29,,81034,3.8,4.8,3.8,40,23,11.8,Recruiter,Remote
+EMP-137,Leo Nasser,Engineering,QA Engineer,Active,2022-12-05,,116512,5.0,3.9,3.4,38,41,3.5,LinkedIn,Hybrid
+EMP-138,Nora Haddad,HR,HR Specialist,Active,2020-05-24,,67798,3.8,3.1,4.1,8,35,6.0,Careers Page,Remote
+EMP-139,Hana Demir,Finance,Payroll Specialist,Active,2019-01-22,,101007,5.0,3.9,4.1,42,4,7.4,Referral,Hybrid
+EMP-140,Jad Yilmaz,Sales,Account Manager,Exited,2016-08-20,2021-08-18,82799,2.4,5.0,4.5,31,47,9.8,Referral,Hybrid
+EMP-141,Kerem Salem,Operations,Operations Coordinator,Active,2014-06-06,,94688,4.1,3.5,4.7,18,46,12.0,Careers Page,Remote
+EMP-142,Sara Salem,Engineering,DevOps Engineer,Active,2025-01-12,,85030,4.3,3.2,3.6,41,7,1.4,Referral,On-site
+EMP-143,Kerem Yousef,HR,People Operations Associate,Active,2015-06-12,,87676,5.0,4.1,3.8,12,41,11.0,University Fair,Hybrid
+EMP-144,Mina Kaya,Operations,Operations Analyst,Active,2014-04-24,,97434,2.4,3.7,4.1,13,8,12.1,LinkedIn,Hybrid
+EMP-145,Sami Karim,Operations,Supply Planner,Active,2022-07-04,,86242,4.2,4.3,4.5,28,21,3.9,Careers Page,Hybrid
+EMP-146,Ava Celik,Marketing,Content Strategist,Active,2015-08-21,,92202,2.1,2.6,3.3,10,23,10.8,Referral,On-site
+EMP-147,Leo Khalil,HR,Training Coordinator,Active,2015-07-21,,91533,2.6,2.1,3.5,11,10,10.9,LinkedIn,On-site
+EMP-148,Rami Khalil,Engineering,DevOps Engineer,Active,2016-05-02,,94068,3.6,3.2,4.8,18,41,10.1,University Fair,Hybrid
+EMP-149,Kerem Abbasi,Support,Customer Success Associate,Active,2024-12-18,,49675,3.8,4.0,3.7,33,30,1.5,Referral,Remote
+EMP-150,Mila Demir,Support,Customer Success Associate,Exited,2024-07-18,2025-05-25,46972,1.9,3.1,3.4,38,30,1.9,LinkedIn,Remote
+EMP-151,Omar Nasser,HR,Recruiter,Active,2019-02-22,,60400,4.1,3.9,3.7,4,28,7.3,Referral,Remote
+EMP-152,Ethan Karim,Engineering,Frontend Developer,Active,2014-03-31,,101909,4.2,4.0,3.9,38,50,12.2,University Fair,On-site
+EMP-153,Leo Arslan,Operations,Supply Planner,Active,2017-04-15,,79111,2.7,3.5,3.9,13,19,9.1,Referral,Remote
+EMP-154,Ryan Arslan,Sales,Sales Executive,Active,2016-02-20,,82653,3.4,2.2,4.2,40,19,10.3,LinkedIn,Hybrid
+EMP-155,Sami Qasem,Marketing,Content Strategist,Active,2022-06-30,,91787,4.6,4.3,2.6,28,37,3.9,Careers Page,On-site
+EMP-156,Nora Eren,Finance,Payroll Specialist,Exited,2025-06-27,2026-02-19,99379,1.9,3.8,4.1,7,16,0.9,University Fair,Remote
+EMP-157,Sami Celik,Engineering,Backend Developer,Active,2014-05-04,,101350,2.1,3.6,2.6,33,22,12.1,Careers Page,Hybrid
+EMP-158,Noah Karim,Engineering,DevOps Engineer,Active,2024-10-16,,97360,4.5,3.5,1.9,7,27,1.6,Referral,Remote
+EMP-159,Lina Eren,Support,Technical Support Agent,Active,2015-11-07,,67667,4.6,3.8,3.7,16,6,10.6,Recruiter,Hybrid
+EMP-160,Adam Mansour,Operations,Operations Analyst,Active,2020-11-24,,90257,3.8,5.0,5.0,38,25,5.5,LinkedIn,On-site
+EMP-161,Kerem Karim,Marketing,Marketing Specialist,Active,2024-05-05,,79777,4.3,3.4,4.1,42,43,2.1,Recruiter,On-site
+EMP-162,Zoe Abbasi,HR,HR Specialist,Active,2014-03-29,,67710,2.2,2.2,3.8,11,46,12.2,Referral,On-site
+EMP-163,Adam Eren,Finance,Financial Analyst,Active,2018-11-22,,101710,3.4,3.1,4.5,22,23,7.5,Careers Page,Remote
+EMP-164,Sami Eren,Finance,Payroll Specialist,Active,2018-07-05,,74692,3.2,4.8,2.9,27,36,7.9,Recruiter,Remote
+EMP-165,Adam Abbasi,Sales,Sales Executive,Active,2022-10-14,,66097,4.9,3.2,2.7,17,20,3.6,Recruiter,On-site
+EMP-166,Sofia Aksoy,Operations,Supply Planner,Active,2020-01-11,,68495,2.3,4.1,4.0,30,5,6.4,Referral,Remote
+EMP-167,Ethan Yilmaz,Support,Support Specialist,Active,2020-03-16,,59444,3.3,3.7,4.8,23,43,6.2,University Fair,Hybrid
+EMP-168,Layla Aydin,HR,HR Specialist,Active,2020-03-22,,55355,3.8,5.0,3.4,10,42,6.2,Referral,Hybrid
+EMP-169,Aiden Khalil,Engineering,QA Engineer,Active,2015-11-26,,91966,3.6,3.9,4.2,24,46,10.5,Referral,On-site
+EMP-170,Yara Celik,Engineering,DevOps Engineer,Active,2020-02-14,,98925,3.0,3.6,3.4,9,39,6.3,Referral,Remote
+EMP-171,Mila Celik,HR,Training Coordinator,Exited,2014-04-06,2022-06-25,56333,2.8,4.4,5.0,15,34,12.2,University Fair,Hybrid
+EMP-172,Emir Duran,Sales,Account Manager,Exited,2018-12-29,2020-07-15,86738,2.9,4.1,4.2,40,5,7.4,Careers Page,On-site
+EMP-173,Lian Yousef,Operations,Operations Analyst,Exited,2017-01-18,2025-07-18,69525,2.1,3.8,3.9,25,12,9.4,Referral,Hybrid
+EMP-174,Emir Demir,Support,Support Specialist,Active,2024-03-25,,67976,4.0,4.6,4.1,8,6,2.2,Referral,Remote
+EMP-175,Ethan Celik,Operations,Supply Planner,Active,2015-06-19,,71258,2.3,3.4,2.9,27,35,11.0,University Fair,Hybrid
+EMP-176,Dalia Kaya,Sales,Account Manager,Active,2025-01-27,,89674,3.1,4.7,3.4,30,8,1.3,LinkedIn,Hybrid
+EMP-177,Mila Arslan,HR,HR Specialist,Active,2016-03-25,,64682,4.0,4.5,3.8,40,34,10.2,Referral,Hybrid
+EMP-178,Mina Kaya,Marketing,SEO Analyst,Exited,2022-09-06,2025-12-25,62077,2.2,3.5,3.3,40,20,3.7,Recruiter,Hybrid
+EMP-179,Maya Demir,Marketing,SEO Analyst,Active,2014-01-30,,64859,1.9,4.0,3.9,15,8,12.3,LinkedIn,Hybrid
+EMP-180,Jad Karim,Operations,Operations Analyst,Active,2021-02-19,,97112,3.5,3.2,3.4,13,13,5.3,University Fair,Remote
